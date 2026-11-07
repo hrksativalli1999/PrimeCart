@@ -14,9 +14,9 @@ const Home = () => {
   }, []);
 
   return (
-    <main className="pt-18">
+    <main className="pt-10">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-blue-50 to-indigo-100 px-5 py-16 text-center sm:px-10 sm:py-20 lg:px-20 lg:py-28">
+      <section className="bg-white px-5 py-16 text-center sm:px-10 sm:py-20 lg:px-20 lg:py-28">
         <div className="max-w-3xl mx-auto">
           <span className="text-blue-700 font-semibold text-sm sm:text-base tracking-widest uppercase">
             Welcome to PrimeCart
