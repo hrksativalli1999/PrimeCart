@@ -2,8 +2,9 @@ import { useState, useEffect } from "react";
 import Fetch from "../services/Fetch";
 import ProductCard from "../components/ProductCard";
 import { useNavigate } from "react-router-dom";
+import DealStrip from "../components/DealStrip";
 
-const Home = () => {
+function Home() {
   const [items, setItems] = useState([]);
   const navigate = useNavigate();
 
@@ -16,6 +17,7 @@ const Home = () => {
   return (
     <main className="pt-10">
       {/* Hero Section */}
+      <DealStrip />
       <section className="bg-white px-5 py-16 text-center sm:px-10 sm:py-20 lg:px-20 lg:py-28">
         <div className="max-w-3xl mx-auto">
           <span className="text-blue-700 font-semibold text-sm sm:text-base tracking-widest uppercase">
@@ -89,6 +91,6 @@ const Home = () => {
       </section>
     </main>
   );
-};
+}
 
 export default Home;

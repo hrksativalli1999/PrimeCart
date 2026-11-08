@@ -3,7 +3,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import ProtectedRoute from "./components/ProtectedRoute";
 
 import Navbar from "./components/Navbar";
-import DealStrip from "./components/DealStrip";
+
 import Footer from "./components/Footer";
 
 import Home from "./pages/Home";
@@ -29,7 +29,7 @@ function App() {
           isLoggedIn={isLoggedIn}
           setIsLoggedIn={setIsLoggedIn}
         />
-        <DealStrip />
+
         <main className="grow">
           <Routes>
             <Route path="/" element={<Home />} />
