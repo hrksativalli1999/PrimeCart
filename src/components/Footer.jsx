@@ -25,14 +25,14 @@ const Footer = () => {
             <a
               href="#"
               aria-label="Instagram"
-              className="transition hover:text-blue-400"
+              className="transition-all duration-300 hover:text-blue-400 hover:scale-110"
             >
               <FaInstagram size={22} />
             </a>
             <a
               href="#"
               aria-label="Telegram"
-              className="transition hover:text-blue-400"
+              className="transition-all duration-300 hover:text-blue-400 hover:scale-110"
             >
               <FaTelegram size={22} />
             </a>
